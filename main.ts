@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const EXCUSE =
-  'Pinecrest Games is moving Starward Reach to 2029 because the trailer we showed in 2023 is still the best version of the game, and the team is rebuilding it frame by frame.';
+  'Thistlewick Games is moving Gravelmoon to 2029 because the 2023 trailer is still the best version of the game, and we are rebuilding it frame by frame from a 720p YouTube rip.';
 
 const MAX_CHARS = 200;
 const chars = [...EXCUSE].length;
