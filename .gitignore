@@ -1,0 +1,5 @@
+.claude/
+skills-lock.json
+out/
+transcripts*.tar.gz
+node_modules/
